@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حصن | حماية موقعك من الهجمات والزوار المؤذيين</title>
+<meta name="description" content="حصن: طبقة حماية أمام موقعك، فحص أمني، وتنبيه فوري لما حد يحاول يدخل بشكل مشبوه أو الموقع يقع.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--g:#00ff66;--d:#00b34a;--bg:#000;--p:#050d07;--line:#0b4d24}
+body{font-family:"Courier New",Consolas,Menlo,monospace,Tahoma;background:var(--bg);color:var(--g);line-height:1.9;position:relative}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;background:repeating-linear-gradient(0deg,rgba(0,255,102,.05) 0,rgba(0,255,102,.05) 1px,transparent 1px,transparent 3px)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at top,rgba(0,255,102,.12),transparent 60%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1050px;margin:auto;padding:0 20px;position:relative;z-index:2}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px dashed var(--line)}
+.logo{font-weight:800;font-size:24px;text-shadow:0 0 10px var(--g)}
+.logo:after{content:"_";animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.btn{background:var(--g);color:#001a09;padding:12px 26px;border-radius:2px;font-weight:700;display:inline-block;box-shadow:0 0 14px rgba(0,255,102,.5)}
+.btn.o{background:none;border:1px solid var(--g);color:var(--g);box-shadow:none}
+.hero{text-align:center;padding:60px 0 50px}
+.hero h1{font-size:40px;line-height:1.5;margin-bottom:16px;text-shadow:0 0 14px rgba(0,255,102,.7)}
+.hero h1 span{background:var(--g);color:#000;padding:0 10px;text-shadow:none}
+.hero p{font-size:18px;color:#7dffb0;max-width:640px;margin:0 auto 28px}
+.hero .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.status,.card{background:var(--p);border:1px solid var(--line);border-radius:2px;box-shadow:0 0 18px rgba(0,255,102,.08) inset}
+.status{max-width:560px;margin:40px auto 0;padding:0 18px 12px;text-align:right}
+.status:before{content:"● ● ●   root@hesn:~# scan";display:block;direction:ltr;text-align:left;color:var(--d);font-size:13px;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:6px}
+.row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.row:last-child{border:0}
+.ok{color:var(--g)}.warn{color:#ffd400}.bad{color:#ff3b3b}
+h2{text-align:center;font-size:28px;margin:60px 0 28px;text-shadow:0 0 10px rgba(0,255,102,.6)}
+h2:before{content:"> "}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{padding:22px}
+.card .i{font-size:18px;direction:ltr;text-align:right;color:var(--d)}.steps .card .i{text-align:center}
+.card h3{margin:8px 0;font-size:19px;color:var(--g)}
+.card p{color:#7dffb0;font-size:15px;opacity:.85}
+.steps .card{text-align:center}
+.plans{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:760px;margin:auto}
+.plan.pro{border-color:var(--g);box-shadow:0 0 22px rgba(0,255,102,.35)}
+.price{font-size:34px;font-weight:800;margin:6px 0;text-shadow:0 0 10px var(--g)}
+.price small{font-size:14px;color:var(--d);font-weight:400}
+.plan ul{list-style:none;margin:14px 0 20px}
+.plan li{padding:4px 0;color:#7dffb0;font-size:15px}
+.plan li:before{content:"[+] ";color:var(--g)}
+form{max-width:480px;margin:auto;display:grid;gap:12px}
+input{padding:14px;border-radius:2px;border:1px solid var(--line);background:#000;color:var(--g);font-size:16px;font-family:inherit}
+input::placeholder{color:#087a35}
+footer{text-align:center;color:var(--d);font-size:13px;padding:50px 0 30px}
+@media(max-width:600px){.hero h1{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo"># حصن</div><a class="btn o" href="#contact">جرّب مجاناً</a></nav>
+
+<section class="hero">
+<h1>موقعك <span>محمي</span> وانت نايم</h1>
+<p>حصن بيقف قدام موقعك ويصد الزوار المؤذيين والهجمات، ويفحص الثغرات، ويبعتلك تنبيه فوري لو حصل أي حاجة غريبة.</p>
+<div class="btns"><a class="btn" href="#contact">افحص موقعك مجاناً</a><a class="btn o" href="#plans">شوف الباقات</a></div>
+<div class="status">
+<div class="row"><b>mysite.com</b><span class="ok">● محمي</span></div>
+<div class="row"><span>طلبات مؤذية تم صدها اليوم</span><b>1,284</b></div>
+<div class="row"><span>شهادة SSL</span><span class="ok">سليمة</span></div>
+<div class="row"><span>مكتبة jQuery قديمة</span><span class="warn">تحتاج تحديث</span></div>
+<div class="row"><span>ملف مكشوف: /backup.zip</span><span class="bad">خطر</span></div>
+</div>
+</section>
+
+<h2>إيه اللي بتاخده مع حصن؟</h2>
+<section class="grid">
+<div class="card"><div class="i">[ FW ]</div><h3>طبقة حماية قدام موقعك</h3><p>بتفلتر الطلبات قبل ما توصل لموقعك. بتمنع البوتات والطلبات المسيئة وتحدد عدد الطلبات المسموح بيها (Rate Limit).</p></div>
+<div class="card"><div class="i">[ SCAN ]</div><h3>تقرير فحص أمني</h3><p>فحص للـ Headers وشهادة SSL والملفات المكشوفة والمكتبات القديمة، وتقرير واضح بالحلول خطوة بخطوة.</p></div>
+<div class="card"><div class="i">[ ALERT ]</div><h3>تنبيه فوري</h3><p>رسالة على واتساب أو الإيميل لما حد يحاول يدخل بشكل مشبوه، أو الصفحة تتغير، أو الموقع يقع.</p></div>
+<div class="card"><div class="i">[ LOG ]</div><h3>تقرير شهري</h3><p>ملخص بكل اللي اتصد واللي اتصلح، يوصلك كل شهر من غير ما تسأل.</p></div>
+</section>
+
+<h2>إزاي بيشتغل؟</h2>
+<section class="grid steps">
+<div class="card"><div class="i">[01]</div><h3>تكتب رابط موقعك</h3><p>من غير ما تثبت أي حاجة.</p></div>
+<div class="card"><div class="i">[02]</div><h3>نفحصه ونديك تقرير</h3><p>تعرف نقاط الضعف في دقايق.</p></div>
+<div class="card"><div class="i">[03]</div><h3>نفعّل الحماية والتنبيهات</h3><p>وانت تكمل شغلك مطمّن.</p></div>
+</section>
+
+<h2 id="plans">الباقات</h2>
+<section class="grid plans">
+<div class="card plan"><h3>الأساسية</h3><div class="price">139 <small>جنيه / شهر</small></div>
+<ul><li>فحص أمني شهري</li><li>تنبيه لو الموقع وقع</li><li>تقرير شهري</li><li>موقع واحد</li></ul><a class="btn o" href="#contact">اطلب الأساسية</a></div>
+<div class="card plan pro"><h3>برو *</h3><div class="price">229 <small>جنيه / شهر</small></div>
+<ul><li>كل مميزات الأساسية</li><li>طبقة حماية وصد البوتات</li><li>Rate Limit مخصص</li><li>تنبيه فوري عند أي محاولة مشبوهة</li><li>تنبيه لو الصفحة اتغيرت</li><li>دعم مباشر</li></ul><a class="btn" href="#contact">اطلب برو</a></div>
+</section>
+
+
+<h2 id="contact">سيب بياناتك ونتواصل معاك</h2>
+<form onsubmit="event.preventDefault();alert('شكراً! دي نسخة تجريبية ولسه مفيش إرسال حقيقي.')">
+<input type="url" placeholder="رابط موقعك (https://...)" required>
+<input type="text" placeholder="رقم واتساب أو إيميل" required>
+<button class="btn" style="border:0;cursor:pointer;font-size:17px;font-family:inherit">ابعتلي التقرير المجاني</button>
+</form>
+
+<footer>حصن © 2026 · خدمة دفاعية لحماية مواقع أصحابها فقط · نسخة تجريبية</footer>
+</div>
+</body></html>
